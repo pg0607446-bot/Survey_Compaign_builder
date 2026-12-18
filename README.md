@@ -2,7 +2,7 @@
 
 A simplified survey campaign builder. Configure a survey from the **Content** and **Styling** tabs and watch a **live mobile preview** update on every change. There is no Save button and no refresh.
 
-**Live demo:** _add your Vercel / Netlify URL here after deploying_
+**Live demo:** (https://survey-compaign-builder-xxaj.vercel.app/)
 
 ## Features
 
@@ -56,4 +56,4 @@ All state lives in one object, `{ content, style }`, held in a React context. Ev
 
 Import the repo into Vercel or Netlify. The framework is detected as Vite, the build command is `npm run build`, and the output directory is `dist`.
 
-**Deployment link:** _paste here_
+**Deployment link:** https://survey-compaign-builder-xxaj.vercel.app/
